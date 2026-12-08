@@ -33,13 +33,13 @@
 
 <text x="25" y="367" font-size="13px" class="section">GITHUB STATS</text>
 <text x="25" y="393" font-size="13px" class="key">Repos</text>
-<text x="25" y="413" font-size="15px" class="value">46</text>
+<text x="25" y="413" font-size="15px" class="value">47</text>
 <text x="180" y="393" font-size="13px" class="key">Stars</text>
 <text x="180" y="413" font-size="15px" class="value">3</text>
 <text x="335" y="393" font-size="13px" class="key">Commits</text>
-<text x="335" y="413" font-size="15px" class="value">1,053</text>
+<text x="335" y="413" font-size="15px" class="value">1,073</text>
 <text x="25" y="443" font-size="13px" class="key">Contributed</text>
-<text x="25" y="463" font-size="15px" class="value">15</text>
+<text x="25" y="463" font-size="15px" class="value">17</text>
 <text x="180" y="443" font-size="13px" class="key">Followers</text>
 <text x="180" y="463" font-size="15px" class="value">59</text>
 <text x="335" y="443" font-size="13px" class="key">Top Lang</text>
